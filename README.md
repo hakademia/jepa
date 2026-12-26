@@ -52,6 +52,18 @@ JEPA is roughly level with an untrained encoder. Finding out why is the next ste
 
 Assran et al., [Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2301.08243), CVPR 2023.
 
-## Credits
+## Project credits
 
-Created by [@AaronDAmin](https://github.com/AaronDAmin), with code written with the help of Claude.
+**Original creator:** [@AaronDAmin](https://github.com/AaronDAmin)  
+**Maintained by:** [Project maintainers](AUTHORS.md)  
+**Community:** [Hakademia](https://github.com/hakademia)
+
+The initial code was written with the help of Claude. See [AUTHORS.md](AUTHORS.md) for individual credits.
+
+## Contributing
+
+Contributions are welcome! Read the [Hakademia contributing guide](https://github.com/hakademia/.github/blob/main/CONTRIBUTING.md) before opening an issue or pull request.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
